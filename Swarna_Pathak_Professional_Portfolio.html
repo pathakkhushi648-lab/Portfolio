@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Swarna Ajay Pathak — Data Analyst portfolio showcasing Python, SQL, Power BI, Excel, analytics projects and Streamlit work.">
+<title>Swarna Ajay Pathak | Data Analyst Portfolio</title>
+<style>
+:root{--navy:#142b4a;--blue:#2f6fed;--ink:#202938;--muted:#667085;--pale:#eef3fa;--line:#dfe6ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.65}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+.navinner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}
+.brand{font-weight:800;color:var(--navy);letter-spacing:.04em}.links{display:flex;gap:20px;flex-wrap:wrap;font-size:.9rem}.links a{color:#3e4a5b}
+.hero{padding:88px 0 78px;background:linear-gradient(135deg,#eaf1fb 0%,#fff 72%);border-bottom:1px solid var(--line)}
+.kicker{color:var(--blue);font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;color:var(--navy);margin:13px 0}
+.hero p{max-width:760px;color:#526071;font-size:1.12rem}
+.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:11px 18px;border-radius:9px;background:var(--blue);color:#fff;font-weight:700;border:1px solid var(--blue)}
+.btn:hover{filter:brightness(.96);text-decoration:none}.btn.secondary{background:#fff;color:var(--navy);border-color:var(--line)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:720px}
+.metric{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px}.metric strong{display:block;font-size:1.55rem;color:var(--navy)}.metric span{font-size:.86rem;color:var(--muted)}
+section{padding:64px 0}.section-title{font-size:1.85rem;color:var(--navy);margin:0 0 8px}.lead{color:var(--muted);max-width:820px;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 5px 20px rgba(20,43,74,.035)}
+.card h3{color:var(--navy);margin:0 0 8px;font-size:1.12rem}.card p{color:#596577;margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.tag{font-size:.78rem;background:var(--pale);color:#294e82;padding:5px 9px;border-radius:99px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}.skill strong{display:block;color:var(--navy);margin-bottom:6px}
+.timeline{border-left:3px solid #cddaf0;padding-left:20px;margin-left:8px}.timeline .card{margin-bottom:14px}
+.project-meta{font-size:.83rem;color:var(--blue);font-weight:700;margin-bottom:9px}
+.cert-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.cert{background:#fff;border:1px solid var(--line);border-radius:11px;padding:15px}
+.contact{background:var(--navy);color:#fff}.contact .section-title{color:#fff}.contact .lead{color:#d7e0ec}.contact a{color:#fff;text-decoration:underline}
+footer{text-align:center;padding:22px;color:var(--muted);font-size:.88rem}
+.note{border-left:4px solid var(--blue);background:#f0f5ff;padding:13px 16px;border-radius:7px;color:#43536a;font-size:.92rem}
+@media(max-width:760px){.navinner{align-items:flex-start;flex-direction:column}.links{gap:12px}.hero{padding:60px 0}.grid,.skills,.cert-list{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}section{padding:48px 0}}
+@media(max-width:420px){.metrics{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navinner">
+  <div class="brand">SWARNA PATHAK</div>
+  <div class="links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+    <a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="kicker">Data Analyst · Ahmedabad, India</div>
+  <h1>Hi, I'm Swarna<br>Ajay Pathak.</h1>
+  <p>Data Analyst with hands-on experience in SQL, Python, Power BI, and Excel. I clean and explore data, build interactive dashboards, and translate analysis into actionable business recommendations.</p>
+  <div class="actions">
+    <a class="btn" href="#projects">Explore Projects</a>
+    <a class="btn secondary" href="https://share.streamlit.io/user/pathakkhushi648-lab" target="_blank" rel="noopener">View Streamlit Apps ↗</a>
+    <a class="btn secondary" href="https://github.com/pathakkhushi648-lab" target="_blank" rel="noopener">GitHub Profile ↗</a>
+  </div>
+  <div class="metrics">
+    <div class="metric"><strong>10,000+</strong><span>Records analysed during internship</span></div>
+    <div class="metric"><strong>15+</strong><span>Interactive visualizations developed</span></div>
+    <div class="metric"><strong>9.1 / 10</strong><span>Academic CGPA</span></div>
+  </div>
+</div></header>
+
+<main>
+<section id="about"><div class="wrap">
+  <h2 class="section-title">About Me</h2>
+  <p class="lead">I am an analytical and detail-oriented Data Analyst with experience across data cleaning, exploratory data analysis, statistical testing, KPI reporting, and dashboard development. I follow a structured approach to problem-solving, collaborate effectively, and enjoy transforming raw data into meaningful business insights.</p>
+  <div class="grid">
+    <div class="card"><h3>Education</h3><p><strong>Bachelor of Science (CS/IT)</strong><br>Silver Oak University<br>2023 – 2026<br>CGPA: 9.1 / 10</p></div>
+    <div class="card"><h3>Professional Focus</h3><p>Business analytics, customer segmentation, trend analysis, data visualization, KPI reporting, and data-driven decision-making.</p></div>
+  </div>
+</div></section>
+
+<section id="skills" style="background:#f0f4f9"><div class="wrap">
+  <h2 class="section-title">Technical Skills</h2><p class="lead">Technologies and analytical methods listed in my resume.</p>
+  <div class="skills">
+    <div class="skill"><strong>Languages & Tools</strong>Python · SQL · MySQL · Advanced Excel · VS Code · Google Colab · Jupyter Notebook · Git · GitHub · AWS Fundamentals</div>
+    <div class="skill"><strong>Python Libraries</strong>Pandas · NumPy · Matplotlib · Seaborn · scikit-learn · SciPy</div>
+    <div class="skill"><strong>Business Intelligence</strong>Power BI · Tableau · DAX · Power Query · Dashboard Development · KPI Reporting · Pivot Tables · Slicers</div>
+    <div class="skill"><strong>Data Analysis</strong>EDA · Data Cleaning & Transformation · Data Validation · Statistical Analysis · Feature Engineering · Hypothesis Testing</div>
+    <div class="skill"><strong>Database & Business</strong>SQL Joins · Aggregations · Subqueries · Data Modelling · Customer Segmentation · Trend Analysis · Business Analytics</div>
+    <div class="skill"><strong>Professional Skills</strong>Analytical Thinking · Problem-Solving · Adaptability · Time Management · Structured Approach</div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2 class="section-title">Professional Experience</h2><p class="lead">Internship experience at Patel Web Solution.</p>
+  <div class="timeline"><div class="card">
+    <h3>Python Intern — Patel Web Solution</h3><div class="project-meta">April 2025 – June 2025</div>
+    <ul>
+      <li>Processed and cleaned 10,000+ records from multi-regional datasets using Python, achieving 98% data accuracy and improving data quality for business KPI reporting.</li>
+      <li>Performed EDA on 12+ business metrics to identify key trends and anomalies, improving decision-making accuracy by 35%.</li>
+      <li>Designed 15+ interactive visualizations using Matplotlib and Seaborn for sales trends, customer segmentation, and business reporting, enhancing stakeholder reporting by 50%.</li>
+      <li>Integrated insights from 5+ regional datasets to support centralized performance tracking across 4 business units.</li>
+    </ul>
+  </div></div>
+</div></section>
+
+<section id="projects" style="background:#f0f4f9"><div class="wrap">
+  <h2 class="section-title">Featured Projects</h2><p class="lead">Project summaries and technologies are based on the details in my resume.</p>
+  <div class="grid">
+    <article class="card"><h3>Customer Churn Analysis</h3><div class="project-meta">7,043 telecom customer records · 11 visualizations</div>
+      <p>Investigated telecom customer records to identify churn patterns and surface the top three risk factors associated with customer attrition. Developed visualizations and customer segmentation analyses to support targeted retention strategies.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div>
+      <p><a href="https://github.com/pathakkhushi648-lab" target="_blank" rel="noopener">Find project on GitHub ↗</a></p>
+    </article>
+    <article class="card"><h3>Flipkart Sales Dashboard</h3>
+      <p>Built interactive Power BI dashboards integrating SQL, DAX, and Power Query to monitor sales performance and business KPIs. Analysed seasonal sales trends and product performance across multiple dimensions.</p>
+      <div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">DAX</span><span class="tag">Power Query</span></div>
+      <p><a href="https://github.com/pathakkhushi648-lab" target="_blank" rel="noopener">Find project on GitHub ↗</a></p>
+    </article>
+    <article class="card"><h3>Taxi Revenue Optimization Analysis</h3>
+      <p>Conducted exploratory data analysis and statistical testing on taxi revenue datasets to uncover revenue patterns, operational inefficiencies, and customer behaviour trends. Used hypothesis testing to validate findings.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Statistics</span><span class="tag">Hypothesis Testing</span></div>
+      <p><a href="https://github.com/pathakkhushi648-lab" target="_blank" rel="noopener">Find project on GitHub ↗</a></p>
+    </article>
+    <article class="card"><h3>Amazon Prime Video Dashboard</h3><div class="project-meta">9,655 titles analysed</div>
+      <p>Designed an interactive Power BI dashboard to analyse content distribution, genre performance, release trends, and audience ratings. Used data cleaning, transformation, KPI reporting, and interactive filters.</p>
+      <div class="tags"><span class="tag">Power BI</span><span class="tag">Power Query</span><span class="tag">DAX</span><span class="tag">Pivot Tables</span><span class="tag">Slicers</span></div>
+      <p><a href="https://github.com/pathakkhushi648-lab" target="_blank" rel="noopener">Find project on GitHub ↗</a></p>
+    </article>
+  </div>
+  <div class="note" style="margin-top:18px">Project buttons currently open your GitHub profile because individual repository URLs were not included in the resume. Replace each with its exact repository link when available.</div>
+</div></section>
+
+<section id="streamlit"><div class="wrap">
+  <h2 class="section-title">Streamlit Apps</h2>
+  <p class="lead">Explore my Streamlit profile and deployed applications.</p>
+  <div class="card">
+    <h3>My Streamlit Workspace</h3>
+    <p>Visit my Streamlit user page to view the applications I have deployed.</p>
+    <a class="btn" href="https://share.streamlit.io/user/pathakkhushi648-lab" target="_blank" rel="noopener">Visit My Streamlit Apps ↗</a>
+  </div>
+</div></section>
+
+<section id="certifications" style="background:#f0f4f9"><div class="wrap">
+  <h2 class="section-title">Certifications</h2><p class="lead">Certifications and training listed in my resume.</p>
+  <div class="cert-list">
+    <div class="cert"><strong>Data Analyst TechWar 2026 Competition</strong><br><span>Red & White Multimedia Education · 2026</span></div>
+    <div class="cert"><strong>Data Analyst Certification</strong><br><span>Simplilearn · 2026</span></div>
+    <div class="cert"><strong>AWS Training & Certification</strong><br><span>Amazon Web Services · 2025</span></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2 class="section-title">Let's Connect</h2>
+  <p class="lead">I am interested in Data Analyst opportunities where I can apply analytical skills and contribute to data-driven decisions.</p>
+  <p><strong>Email:</strong> <a href="mailto:pathakkhushi648@gmail.com">pathakkhushi648@gmail.com</a><br>
+  <strong>Phone:</strong> +91 9510235399<br>
+  <strong>GitHub:</strong> <a href="https://github.com/pathakkhushi648-lab" target="_blank" rel="noopener">github.com/pathakkhushi648-lab</a><br>
+  <strong>Streamlit:</strong> <a href="https://share.streamlit.io/user/pathakkhushi648-lab" target="_blank" rel="noopener">My Streamlit Apps</a><br>
+  <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener">Open LinkedIn</a> <span>(LinkedIn feed link)</span><br>
+  <strong>Location:</strong> Ahmedabad, Gujarat, India</p>
+</div></section>
+</main>
+<footer>© 2026 Swarna Ajay Pathak · Data Analyst Portfolio</footer>
+</body>
+</html>
